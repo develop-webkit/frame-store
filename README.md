@@ -24,7 +24,7 @@
 
 ## 🔗 Live Demo
 
-> **[🚀 View the live demo](https://REPLACE-WITH-YOUR-VERCEL-URL.vercel.app)**  ← _deploy to Vercel and drop your URL here_
+> ### 🔗 [**Live demo → frame-store-ten.vercel.app**](https://frame-store-ten.vercel.app/)
 
 > _Tip: add a screenshot/GIF to `public/preview.png` and reference it here._
 
